@@ -55,7 +55,7 @@ def inject_global_variables():
     return {'_timestamp': str(datetime.datetime.now().timestamp())}
 
 holidayCalendar = {}
-for _year in [114, 115]:
+for _year in [114, 115, 116]:
     with open(f"./notelendar/static/assets/{_year}年中華民國政府行政機關辦公日曆表.csv", encoding="utf-8-sig") as csvfile:
         reader = csv.DictReader(csvfile)
         for row in reader:
